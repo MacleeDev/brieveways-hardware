@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#ffffff"/><rect width="800" height="14" fill="#f26b1d"/>
+<g transform="translate(470 40) scale(1.5)"><ellipse cx="100" cy="172" rx="70" ry="8" fill="#000" opacity=".12"/><circle cx="100" cy="108" r="58" fill="none" stroke="#f26b1d" stroke-width="18"/><circle cx="100" cy="108" r="36" fill="none" stroke="#c4500f" stroke-width="14"/>
+    <path d="M150 140 Q176 150 178 172" stroke="#f26b1d" stroke-width="8" fill="none"/><circle cx="178" cy="174" r="4" fill="#d4a72c"/></g>
+<text x="60" y="110" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#f26b1d" letter-spacing="3">SPECIFICATIONS</text>
+<text x="60" y="170" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Twin &amp; Earth Cable 2.5mm²</text><text x="60" y="214" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">– 100m</text>
+<rect x="60" y="400" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Size</text>
+<text x="716" y="440" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">2.5 mm²</text><rect x="60" y="478" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="518" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Length</text>
+<text x="716" y="518" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">100 m</text><rect x="60" y="556" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="596" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Conductor</text>
+<text x="716" y="596" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">Copper</text><rect x="60" y="634" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="674" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Standard</text>
+<text x="716" y="674" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">KS 04-1037</text>
+<text x="60" y="770" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#9ca3af">BRIEVEWAYS HARDWARE · Illustration</text></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#ffffff"/><rect width="800" height="14" fill="#f26b1d"/>
+<g transform="translate(470 40) scale(1.5)"><ellipse cx="100" cy="172" rx="70" ry="8" fill="#000" opacity=".12"/><rect x="56" y="38" width="88" height="54" rx="8" fill="#ffffff" stroke="#d9dde2" stroke-width="3"/><path d="M44 98 H156 Q156 140 118 146 L114 166 H86 L82 146 Q44 140 44 98 Z" fill="#ffffff" stroke="#d9dde2" stroke-width="3"/>
+    <ellipse cx="100" cy="100" rx="56" ry="8" fill="#d9dde2"/><rect x="120" y="48" width="14" height="6" rx="3" fill="#7d848e"/></g>
+<text x="60" y="110" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#f26b1d" letter-spacing="3">SPECIFICATIONS</text>
+<text x="60" y="170" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Close-Coupled WC Toilet</text><text x="60" y="214" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Suite</text>
+<rect x="60" y="400" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Material</text>
+<text x="716" y="440" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">Vitreous china</text><rect x="60" y="478" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="518" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Outlet</text>
+<text x="716" y="518" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">P-trap</text><rect x="60" y="556" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="596" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Flush</text>
+<text x="716" y="596" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">Dual flush 3/6 L</text>
+<text x="60" y="770" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#9ca3af">BRIEVEWAYS HARDWARE · Illustration</text></svg>

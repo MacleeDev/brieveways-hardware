@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800"><defs><pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#e7e3dc" stroke-width="1"/></pattern></defs>
+<rect width="800" height="800" fill="#f4f2ee"/><rect width="800" height="800" fill="url(#g)"/>
+<circle cx="400" cy="420" r="290" fill="#fff" opacity=".9"/>
+<g transform="translate(100 110) scale(3)"><ellipse cx="100" cy="172" rx="70" ry="8" fill="#000" opacity=".12"/><rect x="24" y="96" width="140" height="40" rx="10" fill="#ffffff" stroke="#d9dde2" stroke-width="3"/><circle cx="46" cy="116" r="10" fill="#d9dde2"/><rect x="43" y="110" width="6" height="12" fill="#2b2f35"/><circle cx="78" cy="116" r="10" fill="#d9dde2"/><rect x="75" y="110" width="6" height="12" fill="#2b2f35"/><circle cx="110" cy="116" r="10" fill="#d9dde2"/><rect x="107" y="110" width="6" height="12" fill="#2b2f35"/><circle cx="142" cy="116" r="10" fill="#d9dde2"/><rect x="139" y="110" width="6" height="12" fill="#2b2f35"/>
+    <path d="M164 116 Q190 116 186 80 Q182 50 150 56" stroke="#2b2f35" stroke-width="5" fill="none"/></g></svg>

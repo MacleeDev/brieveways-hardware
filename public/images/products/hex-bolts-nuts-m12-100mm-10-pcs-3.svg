@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#ffffff"/><rect width="800" height="14" fill="#f26b1d"/>
+<g transform="translate(470 40) scale(1.5)"><ellipse cx="100" cy="172" rx="70" ry="8" fill="#000" opacity=".12"/><path d="M72 46 L128 46 L140 66 L128 86 L72 86 L60 66 Z" fill="#7d848e"/><rect x="88" y="86" width="24" height="76" fill="#aeb4bc"/><path d="M88 94 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 102 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 110 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 118 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 126 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 134 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 142 l24 -4" stroke="#7d848e" stroke-width="2"/><path d="M88 150 l24 -4" stroke="#7d848e" stroke-width="2"/>
+    <path d="M74 120 L126 120 L134 132 L126 144 L74 144 L66 132 Z" fill="#f26b1d"/></g>
+<text x="60" y="110" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#f26b1d" letter-spacing="3">SPECIFICATIONS</text>
+<text x="60" y="170" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Hex Bolts &amp; Nuts M12 ×</text><text x="60" y="214" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">100mm – 10 pcs</text>
+<rect x="60" y="400" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Size</text>
+<text x="716" y="440" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">M12 × 100 mm</text><rect x="60" y="478" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="518" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Quantity</text>
+<text x="716" y="518" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">10 sets</text>
+<text x="60" y="770" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#9ca3af">BRIEVEWAYS HARDWARE · Illustration</text></svg>

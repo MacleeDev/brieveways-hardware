@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#ffffff"/><rect width="800" height="14" fill="#f26b1d"/>
+<g transform="translate(470 40) scale(1.5)"><ellipse cx="100" cy="166" rx="80" ry="8" fill="#000" opacity=".12"/><g transform="skewY(-10) translate(0 30)"><path d="M30 70 h12 v80 h-12 Z" fill="#f26b1d"/><path d="M42 64 h12 v80 h-12 Z" fill="#c4500f"/><path d="M54 70 h12 v80 h-12 Z" fill="#f26b1d"/><path d="M66 64 h12 v80 h-12 Z" fill="#c4500f"/><path d="M78 70 h12 v80 h-12 Z" fill="#f26b1d"/><path d="M90 64 h12 v80 h-12 Z" fill="#c4500f"/><path d="M102 70 h12 v80 h-12 Z" fill="#f26b1d"/><path d="M114 64 h12 v80 h-12 Z" fill="#c4500f"/><path d="M126 70 h12 v80 h-12 Z" fill="#f26b1d"/><path d="M138 64 h12 v80 h-12 Z" fill="#c4500f"/><path d="M150 70 h12 v80 h-12 Z" fill="#f26b1d"/><path d="M162 64 h12 v80 h-12 Z" fill="#c4500f"/></g></g>
+<text x="60" y="110" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#f26b1d" letter-spacing="3">SPECIFICATIONS</text>
+<text x="60" y="170" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Box Profile Iron Sheet</text><text x="60" y="214" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Gauge 30 – 3m</text>
+<rect x="60" y="400" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Gauge</text>
+<text x="716" y="440" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">30</text><rect x="60" y="478" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="518" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Length</text>
+<text x="716" y="518" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">3 m</text><rect x="60" y="556" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="596" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Effective cover width</text>
+<text x="716" y="596" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">≈ 0.76 m</text><rect x="60" y="634" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="674" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Finish</text>
+<text x="716" y="674" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">Pre-painted, galvanised</text>
+<text x="60" y="770" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#9ca3af">BRIEVEWAYS HARDWARE · Illustration</text></svg>

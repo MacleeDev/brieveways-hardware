@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment files: these hold secrets and API keys. Never commit them.
+.env
+.env.*
+!.env.example
+
+# Local database (SQLite)
+prisma/*.db
+prisma/*.db-journal
+*.db
+*.sqlite
+
+# User uploads (served from public/uploads in development)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Testing / coverage
+coverage/
+
+# Deployment platforms
+.vercel/
+.netlify/
+
+# Editors & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code local settings
+.claude/settings.local.json

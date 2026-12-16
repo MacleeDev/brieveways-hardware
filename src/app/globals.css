@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #121417;
+  --color-char: #1b1e22;
+  --color-char-2: #262a30;
+  --color-char-3: #343941;
+  --color-steel: #7d848e;
+  --color-mist: #e9e6e0;
+  --color-sand: #f5f3ef;
+  --color-brand: #f26b1d;
+  --color-brand-dark: #d4560c;
+  --color-brand-light: #ffe3d1;
+  --color-ok: #1f8a4c;
+  --color-warn: #b7791f;
+  --color-bad: #c0392b;
+  --font-display: var(--font-barlow), "Arial Narrow", system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px -12px rgb(0 0 0 / 0.12);
+  --animate-fade-up: fade-up 0.5s ease-out both;
+  --animate-bounce-dot: bounce-dot 1.2s infinite ease-in-out;
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes bounce-dot {
+    0%, 80%, 100% { transform: translateY(0); opacity: 0.4; }
+    40% { transform: translateY(-4px); opacity: 1; }
+  }
+}
+
+@layer base {
+  html { -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
+  body { @apply bg-white text-ink font-sans antialiased; }
+  h1, h2, h3, .font-display { font-family: var(--font-display); letter-spacing: 0.01em; }
+  :focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+  input, select, textarea { font-size: 16px; } /* prevents iOS zoom */
+}
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold uppercase tracking-wide transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold uppercase tracking-wide transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 bg-brand text-white hover:bg-brand-dark; }
+  .btn-dark { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold uppercase tracking-wide transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 bg-char text-white hover:bg-char-3; }
+  .btn-outline { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold uppercase tracking-wide transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 border border-char/20 bg-white text-char hover:border-char; }
+  .btn-ghost-light { @apply inline-flex items-center justify-center gap-2 rounded-md px-5 py-3 text-sm font-semibold uppercase tracking-wide transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50 border border-white/30 text-white hover:bg-white hover:text-char; }
+  .btn-sm { @apply px-3 py-2 text-xs; }
+  .input { @apply w-full rounded-md border border-char/15 bg-white px-3.5 py-2.5 text-[15px] text-ink placeholder:text-steel/80 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/20; }
+  .label { @apply mb-1.5 block text-sm font-medium text-char; }
+  .card { @apply rounded-xl border border-char/10 bg-white shadow-card; }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[0.2em] text-brand; }
+  .section-title { @apply font-display text-3xl font-bold uppercase text-ink sm:text-4xl; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .prose-store p { @apply mb-3 leading-relaxed text-char/80; }
+  .prose-store h2 { @apply mb-3 mt-8 text-2xl font-bold uppercase; }
+  .prose-store ul { @apply mb-4 list-disc pl-6 text-char/80; }
+}
+
+.bg-blueprint {
+  background-image:
+    linear-gradient(rgb(255 255 255 / 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+.bg-hazard {
+  background: repeating-linear-gradient(-45deg, var(--color-brand) 0 14px, var(--color-ink) 14px 28px);
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

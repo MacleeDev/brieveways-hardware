@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#ffffff"/><rect width="800" height="14" fill="#f26b1d"/>
+<g transform="translate(470 40) scale(1.5)"><ellipse cx="100" cy="172" rx="70" ry="8" fill="#000" opacity=".12"/><rect x="30" y="90" width="110" height="34" rx="16" fill="#2b2f35"/><rect x="30" y="90" width="60" height="34" rx="16" fill="#f26b1d"/><rect x="130" y="84" width="26" height="46" rx="6" fill="#7d848e"/>
+    <ellipse cx="160" cy="138" rx="30" ry="8" fill="#aeb4bc"/><path d="M146 60 Q170 60 170 100" stroke="#2b2f35" stroke-width="10" fill="none"/></g>
+<text x="60" y="110" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#f26b1d" letter-spacing="3">SPECIFICATIONS</text>
+<text x="60" y="170" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Angle Grinder 4.5&quot; 850W</text>
+<rect x="60" y="400" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Power</text>
+<text x="716" y="440" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">850 W</text><rect x="60" y="478" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="518" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Disc</text>
+<text x="716" y="518" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">115 mm (4.5&quot;)</text><rect x="60" y="556" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="596" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">No-load speed</text>
+<text x="716" y="596" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">11,000 rpm</text>
+<text x="60" y="770" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#9ca3af">BRIEVEWAYS HARDWARE · Illustration</text></svg>

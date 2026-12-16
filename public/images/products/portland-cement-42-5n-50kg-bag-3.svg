@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+<rect width="800" height="800" fill="#ffffff"/><rect width="800" height="14" fill="#f26b1d"/>
+<g transform="translate(470 40) scale(1.5)"><ellipse cx="100" cy="172" rx="70" ry="8" fill="#000" opacity=".12"/><path d="M48 60 Q100 44 152 60 L160 160 Q100 176 40 160 Z" fill="#d9dde2" stroke="#7d848e" stroke-width="2"/>
+    <path d="M48 60 Q100 44 152 60 L150 74 Q100 60 50 74 Z" fill="#aeb4bc"/>
+    <rect x="62" y="92" width="76" height="40" rx="4" fill="#f26b1d"/><text x="100" y="112" text-anchor="middle" font-family="Arial Black,Arial" font-weight="900" font-size="13" fill="#fff">CEMENT</text>
+    <text x="100" y="126" text-anchor="middle" font-family="Arial" font-weight="700" font-size="9" fill="#fff">50 KG</text>
+    <path d="M58 150 Q100 160 142 150" stroke="#7d848e" stroke-width="2" fill="none"/></g>
+<text x="60" y="110" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" fill="#f26b1d" letter-spacing="3">SPECIFICATIONS</text>
+<text x="60" y="170" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">Portland Cement 42.5N –</text><text x="60" y="214" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="800" fill="#1d2024">50kg Bag</text>
+<rect x="60" y="400" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Class</text>
+<text x="716" y="440" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">42.5N</text><rect x="60" y="478" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="518" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Weight</text>
+<text x="716" y="518" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">50 kg</text><rect x="60" y="556" width="680" height="64" rx="10" fill="#f4f2ee"/>
+<text x="84" y="596" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Standard</text>
+<text x="716" y="596" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">KS EAS 18-1</text><rect x="60" y="634" width="680" height="64" rx="10" fill="#ffffff"/>
+<text x="84" y="674" font-family="Arial,Helvetica,sans-serif" font-size="24" fill="#6b7280">Recommended use</text>
+<text x="716" y="674" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#1d2024">Structural concrete, slabs, beam</text>
+<text x="60" y="770" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#9ca3af">BRIEVEWAYS HARDWARE · Illustration</text></svg>
