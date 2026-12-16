@@ -8,6 +8,38 @@ Built with Next.js 15 (App Router), TypeScript, Tailwind CSS v4, Prisma and Zod.
 
 ---
 
+## Screenshots
+
+> The store runs on demo inventory. The admin dashboard screenshots use temporary sample orders so the charts have data to show.
+
+### Storefront
+
+| Home | Smart search ("plumbing under 5k") |
+|---|---|
+| ![Home page](docs/screenshots/home.png) | ![Smart search results](docs/screenshots/smart-search.png) |
+| **Product page** | **AI shopping assistant** |
+| ![Product page](docs/screenshots/product.png) | ![Brieveways AI Assistant](docs/screenshots/ai-assistant.png) |
+| **Categories** | **Cart** |
+| ![Categories](docs/screenshots/categories.png) | ![Cart](docs/screenshots/cart.png) |
+| **Checkout** | **Mobile** |
+| ![Checkout](docs/screenshots/checkout.png) | <img src="docs/screenshots/mobile-home.png" alt="Mobile home page" width="260"> |
+
+Full-length home page: [docs/screenshots/home-full.png](docs/screenshots/home-full.png)
+
+### Admin dashboard
+
+| Overview | Sales analytics |
+|---|---|
+| ![Admin overview](docs/screenshots/admin-overview.png) | ![Sales analytics](docs/screenshots/admin-analytics.png) |
+| **Orders** | **Products** |
+| ![Orders](docs/screenshots/admin-orders.png) | ![Products](docs/screenshots/admin-products.png) |
+| **Inventory** | **AI assistant settings** |
+| ![Inventory](docs/screenshots/admin-inventory.png) | ![AI assistant settings](docs/screenshots/admin-ai-assistant.png) |
+| **Store settings** | |
+| ![Settings](docs/screenshots/admin-settings.png) | |
+
+---
+
 ## Quick start
 
 Requirements: Node.js 20+ and npm.
